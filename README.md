@@ -33,7 +33,7 @@ aesona
 ```
 
 First launch will ask for your API key. Get one from the
-[console](https://aesona.ai/console).
+[console](https://www.aesona.ai/api).
 
 ## Flags
 
@@ -64,4 +64,4 @@ secret.
 
 ## License
 
-MIT.
+Copyright Thoughtform Inc.
