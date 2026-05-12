@@ -56,7 +56,7 @@ from rich.text import Text
 from rich.theme import Theme
 
 
-DEFAULT_BASE_URL = os.environ.get("AESONA_BASE_URL", "https://aesona.ai")
+DEFAULT_BASE_URL = os.environ.get("AESONA_BASE_URL", "https://www.aesona.ai")
 CONFIG_PATH = Path.home() / ".aesona" / "config.json"
 IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".gif", ".webp"}
 # Recognized as images for classification but unsupported by the API — we
